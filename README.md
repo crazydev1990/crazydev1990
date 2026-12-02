@@ -3,6 +3,12 @@
 ### Senior PHP Developer | Full-Stack Web Developer | React & JavaScript Developer
 
 **7+ Years of Professional Development Experience**
+Building Scalable & Reliable Web Applications
+Laravel · Yii · WordPress · MySQL · REST APIs · AWS
+
+
+
+Backend Development | Full-Stack Growth
 
 **GitHub:** [github.com/crazydev1990](https://github.com/crazydev1990)
 
